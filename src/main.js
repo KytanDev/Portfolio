@@ -37,7 +37,7 @@ engine.scene.add(accretionDisk.mesh);
 
 // Satellites
 const satellites = [];
-const satelliteCount = 8;
+const satelliteCount = 0;
 
 for (let i = 0; i < satelliteCount; i++)
 {
